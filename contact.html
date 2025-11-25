@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อฉัน - Contact Me</title>
+    <!-- เชื่อมโยงไฟล์ styles.css เพื่อใช้ร่วมกัน -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+</head>
+<body>
+
+    <div class="container">
+        <h1>หน้าการติดต่อ (Contact Me)</h1>
+
+        <!-- รายการติดต่อ (ul หรือ ol) -->
+        <h2>ช่องทางติดต่อ</h2>
+        <ul class="contact-list">
+            <li><strong>อีเมล:</strong> ratthapoom681@gmail.com</li>
+            <li><strong>โทรศัพท์:</strong> 0XX-XXX-XXXX</li>
+        </ul>
+
+        <hr>
+
+        <!-- ฟอร์มการติดต่อ -->
+        <h2>ส่งข้อความถึงฉัน</h2>
+        <form class="contact-form" action="#" method="POST">
+            <div>
+                <label for="name">ชื่อ-นามสกุล:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div>
+                <label for="email">อีเมล:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div>
+                <label for="subject">หัวข้อ:</label>
+                <input type="text" id="subject" name="subject">
+            </div>
+            <div>
+                <label for="message">ข้อความ:</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+            <button type="submit" class="submit-btn">ส่งข้อความ</button>
+        </form>
+
+        <!-- ปุ่มกลับสู่หน้าหลัก -->
+        <div class="button-group">
+            <a href="index.html" class="back-btn">← กลับสู่หน้าหลัก (Home)</a>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Rattapoom Wangdet | Contact Page</p>
+        </footer>
+    </div>
+
+</body>
+</html>
